@@ -1,0 +1,42 @@
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overscroll-behavior: none;
+}
+
+input,
+button,
+select,
+textarea {
+  font-size: 16px;
+}
+
+.animate-bounce,
+.animate-pulse,
+.animate-confetti,
+.animate-scale-in {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+::selection {
+  background-color: rgba(6, 182, 212, 0.3);
+}
+
+::-moz-selection {
+  background-color: rgba(6, 182, 212, 0.3);
+}
